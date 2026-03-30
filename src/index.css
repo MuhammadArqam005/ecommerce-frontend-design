@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root{
+    background-color: #F7FAFC;
+    overflow-x: hidden;
+}
+
+@theme{
+    --breakpoint-mm : 320px;
+}
+
+

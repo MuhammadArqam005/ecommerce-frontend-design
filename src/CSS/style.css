@@ -1,0 +1,47 @@
+#language,#language::picker(select){
+    appearance: base-select;
+}
+
+#language::picker-icon{
+    content: url(../images/assets/Layout/Form/input-group/Icon/control/Vector2.png);
+
+}
+
+
+/* select,::picker(select){
+    appearance: none;
+}
+
+#category,#currency{
+    background-image: url(../images/assets/Layout/Form/input-group/Icon/control/Vector.png);
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+     */
+
+
+
+input:focus , select:focus{
+    outline: none;
+}
+
+.footer-col a:first-child{
+    margin: 10px 0px;
+}
+
+ input[type="checkbox"]:checked::after {
+            content: "";
+            position: absolute;
+            left: 5px;
+            top: 1px;
+            width: 6px;
+            height: 12px;
+            border-width: 0 3px 3px 0;
+            transform: rotate(45deg);
+            border-color: white;
+            border-style: solid;
+            transition: all ease-in-out 0.3s;
+ }
+
+
+
+
